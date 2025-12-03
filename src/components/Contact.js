@@ -56,15 +56,15 @@ const Contact = () => {
                     <div>
                       <p className="text-white/80 text-sm">Phone</p>
                       <a 
-                        href="tel:+919360515345" 
+                        href="tel:+919003344049" 
                         className="text-white hover:text-violet-300 transition-colors text-lg md:text-xl font-semibold"
                       >
-                        +91 93605 15345
+                        +91 9003344049
                       </a>
                     </div>
                   </div>
                   <motion.a
-                    href="tel:+919360515345"
+                    href="tel:+919003344049"
                     className="p-3 bg-violet-500/20 w-12 h-12 hover:bg-violet-500/30 text-violet-300 rounded-full border border-violet-500/30 transition-all flex items-center justify-center group-hover:scale-110"
                     whileHover={{ scale: 1.1 }}
                     whileTap={{ scale: 0.9 }}
@@ -78,15 +78,15 @@ const Contact = () => {
                     <div>
                       <p className="text-white/80 text-sm">Email</p>
                       <a 
-                        href="mailto:sukanth0021@gmail.com" 
+                        href="mailto:rammithchinnadurai@gmail.com" 
                         className="text-white hover:text-pink-300 transition-colors text-lg md:text-xl font-semibold"
                       >
-                        sukanth0021@gmail.com
+                        rammithchinnadurai@gmail.com
                       </a>
                     </div>
                   </div>
                   <motion.a
-                    href="mailto:sukanth0021@gmail.com"
+                    href="mailto:rammithchinnadurai@gmail.com"
                     className="p-3 bg-pink-500/20 w-12 h-12 hover:bg-pink-500/30 text-pink-300 rounded-full border border-pink-500/30 transition-all flex items-center justify-center group-hover:scale-110"
                     whileHover={{ scale: 1.1 }}
                     whileTap={{ scale: 0.9 }}

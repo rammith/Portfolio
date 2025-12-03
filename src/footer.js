@@ -45,7 +45,7 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-transparent bg-clip-text bg-gradient-to-r from-violet-500 to-pink-500 text-4xl md:text-5xl font-extrabold tracking-tight">
-              SUKANTH R
+              RAMMITH C
             </h3>
             <p className="text-white/70 text-sm md:text-base mt-2">Full Stack Developer</p>
           </motion.div>
@@ -84,7 +84,7 @@ const Footer = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <motion.a
-              href="https://www.linkedin.com/in/sukanth-r-24638a259"
+              href="https://www.linkedin.com/in/rammith-c/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-blue-600/20 hover:bg-blue-600/30 text-blue-300 rounded-full border border-blue-600/30 transition-all glow-hover w-12 h-12 flex items-center justify-center"
@@ -95,7 +95,7 @@ const Footer = () => {
             </motion.a>
             
             <motion.a
-              href="https://wa.me/919360515345"
+              href="https://wa.me/919003344049"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-green-600/20 hover:bg-green-600/30 text-green-300 rounded-full border border-green-600/30 transition-all glow-hover w-12 h-12 flex items-center justify-center"
@@ -106,7 +106,7 @@ const Footer = () => {
             </motion.a>
             
             <motion.a
-              href="https://github.com/Sukanth-R"
+              href="https://github.com/rammith"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-purple-600/20 hover:bg-purple-600/30 text-purple-300 rounded-full border border-purple-600/30 transition-all glow-hover w-12 h-12 flex items-center justify-center"
@@ -124,7 +124,7 @@ const Footer = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.6 }}
           >
-            © {new Date().getFullYear()} Sukanth R. All rights reserved.
+            © {new Date().getFullYear()} Rammith C. All rights reserved.
           </motion.p>
         </div>
       </div>

@@ -6,11 +6,11 @@ const Certifications = () => {
   const certifications = [
     {
       id: 1,
-      title: "Azure AI Engineer Associate",
-      issuer: "Microsoft",
-      date: "November 2024",
-      certificateLink: "https://learn.microsoft.com/api/credentials/share/en-us/SukanthR-9567/A9354BD9505C2A8C?sharingId=C464AABD25BC353",
-      image: "https://ai-market.jp/wp-content/uploads/2024/04/6-1200x675.jpg"
+      title: "AWS Certified Cloud Practitioner",
+      issuer: "Amazon Web Services",
+      date: "February 2025",
+      certificateLink: "https://drive.google.com/file/d/1V4D-9WTf6AMciPz-hXYaKnzypKeOSGdj/view?usp=sharing",
+      image: "https://apclearning.com/wp-content/uploads/2021/09/AWS2.jpg"
     },
    
   ];

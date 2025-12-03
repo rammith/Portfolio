@@ -19,29 +19,29 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "VR Platform",
-      image: "https://cdn.thewirecutter.com/wp-content/media/2024/10/vrheadsets-2048px-08406.jpg",
-      description: "Full-featured VR platform for my department.",
-      technologies: ["3DVista","Insta360"],
-      gitLink: "https://github.com/Sukanth-R/vrdeploy.git",
+      title: "FITMIND",
+      image: "/images/fitmind.jpg",
+      description: "AI-based mental wellness support system with emotion detection.",
+      technologies: ["React","NLP","Python"],
+      gitLink: "https://github.com/rammith/Fitmind.git",
       hostedLink: "https://kongu.edu/itpark360/",
-      date: "June 2023",
+      date: "June 2024",
       detailsContent: `
         <div style="padding: 2rem; color: white;">
           <h2 style="font-size: 1.75rem; font-weight: bold; margin-bottom: 1.5rem; background: linear-gradient(to right, #a78bfa, #ec4899); -webkit-background-clip: text; color: transparent;">
-            VR Platform Details
+            FITMIND Details
           </h2>
           <div style="display: grid; gap: 1.5rem;">
             <div style="background: rgba(255, 255, 255, 0.05); padding: 1.5rem; border-radius: 0.75rem; border: 1px solid rgba(255, 255, 255, 0.1);">
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Project Overview</h3>
               <p style="color: rgba(255, 255, 255, 0.85); margin-bottom: 0.75rem; font-size: 0.95rem;">
-                A comprehensive VR platform featuring department structure and its resourses.
+                AI-powered mental wellness system that detects emotions from face expressions, voice tone, and text to provide supportive guidance.
               </p>
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Key Features</h3>
               <ul style="color: rgba(255, 255, 255, 0.85); padding-left: 1.25rem; list-style-type: disc; font-size: 0.95rem;">
-                <li style="margin-bottom: 0.5rem;">The site is designed to provide an interactive, panoramic walkthrough of the IT Park.</li>
-                <li style="margin-bottom: 0.5rem;">Essential areas—like conference halls, workspaces, amenities—are marked with interactive hotspots or info points</li>
-                <li style="margin-bottom: 0.5rem;">A clean, minimal loading screen eases users into the virtual tour</li>
+                <li style="margin-bottom: 0.5rem;">Real-time emotion detection through facial, voice, and text sentiment analysis</li>
+                <li style="margin-bottom: 0.5rem;">CBT-based intelligent chatbot for personalized mental health support</li>
+                <li style="margin-bottom: 0.5rem;">User mood tracking dashboard with progress monitoring</li>
               </ul>
             </div>
           </div>
@@ -50,30 +50,30 @@ const Projects = () => {
     },
     {
       id: 2,
-      title: "E-Platform for AUTOMAX",
-      image: "https://www.shutterstock.com/image-vector/concept-web-design-website-page-260nw-1939082209.jpg",
-      description: "E-platform for a company called AUTOMAX,which is a light production company.",
-      technologies: ["Reactjs","Tailwind CSS","Nodejs","Expressjs","Mongodb"],
-      gitLink: "https://github.com/Sukanth-R/automax.git",
+      title: "Mithun Electricals",
+      image: "/images/mithun1.avif",
+      description: "Business website for Mithun Electricals showcasing products and enabling customer enquiries.",
+      technologies: ["Reactjs","Nodejs","Mongodb"],
+      gitLink: "https://github.com/rammith/mithun-electricals.git",
       hostedLink: "https://astraautomax.in",
       date: "June 2023",
       detailsContent: `
         <div style="padding: 2rem; color: white;">
           <h2 style="font-size: 1.75rem; font-weight: bold; margin-bottom: 1.5rem; background: linear-gradient(to right, #a78bfa, #ec4899); -webkit-background-clip: text; color: transparent;">
-            E-Platform Details
+            Mithun Electricals – Project Details
           </h2>
           <div style="display: grid; gap: 1.5rem;">
             <div style="background: rgba(255, 255, 255, 0.05); padding: 1.5rem; border-radius: 0.75rem; border: 1px solid rgba(255, 255, 255, 0.1);">
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Project Overview</h3>
               <p style="color: rgba(255, 255, 255, 0.85); margin-bottom: 0.75rem; font-size: 0.95rem;">
-                A comprehensive E-platform for AUTOMAX featuring their products and their services.
+                A professional business platform showcasing electrical products and services with a streamlined customer inquiry process.
               </p>
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Key Features</h3>
               <ul style="color: rgba(255, 255, 255, 0.85); padding-left: 1.25rem; list-style-type: disc; font-size: 0.95rem;">
-                <li style="margin-bottom: 0.5rem;">Dynamic website,allowing admin to change the content in the webpage</li>
-                <li style="margin-bottom: 0.5rem;">Smooth communication between customers and the admin</li>
-                <li style="margin-bottom: 0.5rem;">A clean, minimal loading screen eases users</li>
-              </ul>
+              <li style="margin-bottom: 0.5rem;">Product catalog with detailed information and categorized view</li>
+              <li style="margin-bottom: 0.5rem;">Customer enquiry form directly linked to admin dashboard</li>
+              <li style="margin-bottom: 0.5rem;">Fully responsive design for seamless mobile and desktop experience</li>
+            </ul>
             </div>
           </div>
         </div>
@@ -81,29 +81,31 @@ const Projects = () => {
     },
     {
       id: 3,
-      title: "Simple Calculator",
-      image: "https://t4.ftcdn.net/jpg/11/29/36/71/360_F_1129367146_3y83JadI7GXQQtfEQAXFYZFqe2juWZlz.jpg",
-      description: "A simple calculator that performs arithmetic operation.",
-      technologies: ["HTML","CSS","JavaScript","Bootstrap"],
-      gitLink: "https://github.com/Sukanth-R/calculator.git",
+      title: "Book Recommendation System",
+      image: "/images/book.jpg",
+      description: "A smart book recommendation platform with personalized suggestions using collaborative and content-based filtering.",
+      technologies: ["React-vite", "Nodejs", "MongoDB", "Machine Learning"],
+      gitLink: "https://github.com/rammith/Book-Recommendation-System.git",
       hostedLink: "https://sukanth-r.github.io/calculator/",
       date: "June 2023",
       detailsContent: `
         <div style="padding: 2rem; color: white;">
           <h2 style="font-size: 1.75rem; font-weight: bold; margin-bottom: 1.5rem; background: linear-gradient(to right, #a78bfa, #ec4899); -webkit-background-clip: text; color: transparent;">
-            VR Platform Details
+            Book Recommendation System – Details
           </h2>
           <div style="display: grid; gap: 1.5rem;">
             <div style="background: rgba(255, 255, 255, 0.05); padding: 1.5rem; border-radius: 0.75rem; border: 1px solid rgba(255, 255, 255, 0.1);">
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Project Overview</h3>
               <p style="color: rgba(255, 255, 255, 0.85); margin-bottom: 0.75rem; font-size: 0.95rem;">
-                A simple calculator designed using html,css,javascript and bootstrap to perform arithmetic operation.
+                A personalized book recommendation web application that suggests books based on user preferences, ratings, and reading interests.
               </p>
               <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem; color: white;">Key Features</h3>
               <ul style="color: rgba(255, 255, 255, 0.85); padding-left: 1.25rem; list-style-type: disc; font-size: 0.95rem;">
-                <li style="margin-bottom: 0.5rem;">The site is designed to provide a simple calculation</li>
-                <li style="margin-bottom: 0.5rem;">A clean, minimal loading screen eases users</li>
-              </ul>
+                <li style="margin-bottom: 0.5rem;">AI-driven recommendations using Collaborative & Content-based filtering</li>
+                <li style="margin-bottom: 0.5rem;">User account system with ratings, to-read lists, and reviews</li>
+                <li style="margin-bottom: 0.5rem;">Interactive UI to discover and search thousands of books</li>
+                </ul>
+
             </div>
           </div>
         </div>
